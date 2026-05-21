@@ -1,0 +1,128 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/suwacode/prueba/tallerE/Calculadora.Consola/Calculadora.Consola.csproj": {}
+  },
+  "projects": {
+    "/home/suwacode/prueba/tallerE/Calculadora.Consola/Calculadora.Consola.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/suwacode/prueba/tallerE/Calculadora.Consola/Calculadora.Consola.csproj",
+        "projectName": "Calculadora.Consola",
+        "projectPath": "/home/suwacode/prueba/tallerE/Calculadora.Consola/Calculadora.Consola.csproj",
+        "packagesPath": "/home/suwacode/.nuget/packages/",
+        "outputPath": "/home/suwacode/prueba/tallerE/Calculadora.Consola/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/suwacode/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/suwacode/prueba/tallerE/Calculadora.Logica/Calculadora.Logica.csproj": {
+                "projectPath": "/home/suwacode/prueba/tallerE/Calculadora.Logica/Calculadora.Logica.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/snap/dotnet-sdk/256/sdk/8.0.407/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/suwacode/prueba/tallerE/Calculadora.Logica/Calculadora.Logica.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/suwacode/prueba/tallerE/Calculadora.Logica/Calculadora.Logica.csproj",
+        "projectName": "Calculadora.Logica",
+        "projectPath": "/home/suwacode/prueba/tallerE/Calculadora.Logica/Calculadora.Logica.csproj",
+        "packagesPath": "/home/suwacode/.nuget/packages/",
+        "outputPath": "/home/suwacode/prueba/tallerE/Calculadora.Logica/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/suwacode/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/snap/dotnet-sdk/256/sdk/8.0.407/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
